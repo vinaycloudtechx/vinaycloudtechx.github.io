@@ -1,0 +1,227 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" data-config-attr="content" data-config-val="metaDescription"
+        content="Vinay - Senior DevSecOps & Multi-Cloud Architect Portfolio. 10+ years of experience in Azure, AWS, GCP, Kubernetes, CI/CD, and Security.">
+    <title data-config-text="metaTitle">Vinay | Senior DevSecOps & Multi-Cloud Architect</title>
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&family=Fira+Code:wght@400;500&display=swap"
+        rel="stylesheet">
+
+    <!-- FontAwesome for standard icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body class="light-theme">
+
+    <!-- Glassmorphic Header -->
+    <header class="header">
+        <!-- Row 1: Logo + Page Switcher + Actions -->
+        <div class="header-top">
+            <div class="header-container">
+                <a href="index.html" class="logo" id="logo-link">
+                    <span class="logo-accent">&lt;</span><span data-config-text="nameUpper">VINAY</span><span class="logo-accent">.IO /&gt;</span>
+                </a>
+
+                <!-- Page Switcher -->
+                <div class="page-switcher">
+                    <a href="index.html" class="page-switch-btn" id="switch-portfolio">
+                        <i class="fa-solid fa-briefcase"></i>
+                        <span>Portfolio</span>
+                    </a>
+                    <a href="dso.html" class="page-switch-btn" id="switch-dso">
+                        <i class="fa-solid fa-bolt"></i>
+                        <span>DevOps Second Opinion</span>
+                        <span class="pulse-dot"></span>
+                    </a>
+                    <a href="products-dashboard.html" class="page-switch-btn active" id="switch-products">
+                        <i class="fa-solid fa-cubes"></i>
+                        <span>Products</span>
+                    </a>
+                </div>
+
+                <div class="header-actions">
+                    <button class="theme-toggle" id="theme-toggle-btn" aria-label="Toggle theme">
+                        <i class="fa-solid fa-moon"></i>
+                    </button>
+                    <button class="mobile-toggle" id="mobile-toggle-btn" aria-label="Toggle menu">
+                        <i class="fa-solid fa-bars"></i>
+                    </button>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <div id="page-products" class="page-content">
+        
+        <!-- View 3: Product - Viral Topic Generator -->
+        <div id="product-viral-generator" class="product-sub-view">
+            <section class="dso-section">
+                <div class="container">
+                    <div class="product-back-bar">
+                        <a href="products-dashboard.html" class="back-to-products-btn">
+                            <i class="fa-solid fa-chevron-left"></i> Back to Products
+                        </a>
+                    </div>
+
+                    <div class="dso-hero-content" style="margin-top: 1rem;">
+                        <div class="dso-badge">
+                            <span class="dso-badge-dot"></span>
+                            <span>Viral Tech Content Engine</span>
+                        </div>
+                        <h1 class="dso-title" style="font-size: 2.2rem;">
+                            Viral Tech <span class="text-gradient">Topic Generator</span>
+                        </h1>
+                    </div>
+
+                    <div class="idea-generator-container">
+                        <!-- Inputs -->
+                        <div class="idea-inputs-card">
+                            <h3><i class="fa-solid fa-sliders text-accent"></i> Content Options</h3>
+
+                            <div class="form-group">
+                                <label for="viral-keyword">Custom Topic / Keyword <span class="dso-optional">(optional)</span></label>
+                                <input type="text" id="viral-keyword" class="idea-select" placeholder="e.g. AWS billing alerts, GitOps drift...">
+                            </div>
+
+                            <div class="form-group">
+                                <label for="viral-topic">Core Subject Matter</label>
+                                <select id="viral-topic" class="idea-select">
+                                    <option value="k8s">Kubernetes, Containers & Orchestration</option>
+                                    <option value="iac">Infrastructure as Code & GitOps Struggles</option>
+                                    <option value="sre">Observability, Outages & SRE Pain Points</option>
+                                    <option value="career">DevOps Careers, Salaries & Burnout</option>
+                                    <option value="ai">AI Coding Assistants vs Real Infra Engineers</option>
+                                </select>
+                            </div>
+
+                            <div class="form-group">
+                                <label>Target Tone / Style</label>
+                                <div class="complexity-options">
+                                    <button class="viral-tone-btn active" data-tone="debate">
+                                        <span>Debate Hook</span>
+                                    </button>
+                                    <button class="viral-tone-btn" data-tone="story">
+                                        <span>Case Study</span>
+                                    </button>
+                                    <button class="viral-tone-btn" data-tone="value">
+                                        <span>Value Bomb</span>
+                                    </button>
+                                </div>
+                            </div>
+
+                            <button id="generate-viral-btn" class="btn btn-primary btn-block">
+                                <i class="fa-solid fa-fire"></i> Generate Viral Draft
+                            </button>
+                        </div>
+
+                        <!-- Outputs -->
+                        <div class="idea-output-card">
+                            <div id="viral-output-placeholder" class="idea-output-empty">
+                                <i class="fa-solid fa-bullhorn"></i>
+                                <h4>Ready to Draft</h4>
+                                <p>Configure your content inputs on the left and click "Generate Viral Draft" to compile your viral post blueprint.</p>
+                            </div>
+
+                            <div id="viral-output-loading" class="hidden">
+                                <div class="loading-spinner-container">
+                                    <div class="spinner"></div>
+                                    <div class="loading-logs" id="viral-loading-logs">
+                                        <p>// Launching viral analysis engine...</p>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <div id="viral-output-content" class="hidden">
+                                <div class="viral-score-container">
+                                    <div class="viral-score-header">
+                                        <span class="viral-score-title">Estimated Virality Score</span>
+                                        <span class="viral-score-number" id="viral-score-number">94%</span>
+                                    </div>
+                                    <div class="viral-score-bar-bg">
+                                        <div class="viral-score-bar-fill" id="viral-score-bar-fill"></div>
+                                    </div>
+                                </div>
+
+                                <div class="idea-card-header" style="border-bottom: none; padding-bottom: 0; margin-bottom: 1.5rem;">
+                                    <div class="idea-badge-container">
+                                        <span class="idea-badge complexity-senior" id="viral-badge-style">Debate Hook</span>
+                                        <span class="idea-badge badge-cloud" id="viral-badge-topic">Kubernetes</span>
+                                    </div>
+                                </div>
+
+                                <div class="idea-section-block">
+                                    <h5><i class="fa-solid fa-heading text-accent"></i> Recommended Title</h5>
+                                    <h3 id="viral-suggested-title" style="font-family: var(--font-heading); font-size: 1.35rem; font-weight: 600; line-height: 1.4; color: var(--text-primary); margin-top: 0.25rem; margin-bottom: 0;">Post Concept Title</h3>
+                                </div>
+
+                                <div class="idea-section-block">
+                                    <h5><i class="fa-solid fa-image text-accent"></i> Thumbnail / Visual Concept</h5>
+                                    <div class="viral-visual-concept" id="viral-visual-concept">A split screen showing an AWS billing alert and an engineer facepalming.</div>
+                                </div>
+
+                                <div class="idea-section-block">
+                                    <h5><i class="fa-solid fa-magnet text-accent"></i> Hook Angle</h5>
+                                    <p id="viral-hook-angle" style="font-size: 0.95rem; color: var(--text-secondary); margin-bottom: 0;">An explanation of why this angle hooks readers.</p>
+                                </div>
+
+                                <div class="idea-section-block">
+                                    <h5><i class="fa-solid fa-quote-left text-accent"></i> Post Text (Ready to Copy)</h5>
+                                    <div class="viral-post-box" id="viral-post-text">
+                                        This is a preview.
+                                    </div>
+                                </div>
+
+                                <div class="idea-section-block" style="border-bottom: 1px solid var(--border-color); padding-bottom: 1.5rem; margin-bottom: 1.5rem;">
+                                    <h5><i class="fa-solid fa-hashtag text-accent"></i> Recommended Tags</h5>
+                                    <ul class="tech-stack-list" id="viral-tags-list" style="margin-top: 0.5rem;">
+                                        <li>#Kubernetes</li>
+                                    </ul>
+                                </div>
+
+                                <div class="idea-actions-footer" style="border-top: none; padding-top: 0; margin-top: 0;">
+                                    <button id="copy-viral-btn" class="btn btn-secondary btn-sm">
+                                        <i class="fa-solid fa-copy"></i> Copy Post Text
+                                    </button>
+                                    <button id="discuss-viral-btn" class="btn btn-primary btn-sm">
+                                        <i class="fa-solid fa-share-nodes"></i> Share Feedback
+                                    </button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+        </div>
+
+        <!-- DSO Footer for consistency -->
+        <footer class="footer dso-footer">
+            <div class="container footer-container">
+                <p>&copy; 2026 <span data-config-text="name">Vinay</span>. All rights reserved. Managed with GitOps.</p>
+                <div class="footer-socials">
+                    <a href="mailto:vinaycloudtech@gmail.com" data-config-href="email" data-config-prefix="mailto:" aria-label="Email"><i
+                            class="fa-solid fa-envelope"></i></a>
+                    <a href="tel:+919036133549" data-config-href="phoneIndiaRaw" data-config-prefix="tel:" aria-label="Phone"><i class="fa-solid fa-phone"></i></a>
+                    <a href="#" data-config-href="linkedinUrl" aria-label="LinkedIn"><i class="fa-brands fa-linkedin"></i></a>
+                    <a href="#" data-config-href="githubUrl" aria-label="GitHub"><i class="fa-brands fa-github"></i></a>
+                    <a href="#" data-config-href="youtubeUrl" aria-label="YouTube" target="_blank" rel="noopener noreferrer"><i class="fa-brands fa-youtube"></i></a>
+                    <a href="#" data-config-href="mediumUrl" aria-label="Medium" target="_blank" rel="noopener noreferrer"><i class="fa-brands fa-medium"></i></a>
+                    <a href="#" data-config-href="xUrl" aria-label="X" target="_blank" rel="noopener noreferrer"><i class="fa-brands fa-x-twitter"></i></a>
+                </div>
+            </div>
+        </footer>
+    </div>
+
+    <script src="config.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>

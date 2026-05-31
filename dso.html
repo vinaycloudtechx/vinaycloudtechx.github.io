@@ -1,0 +1,574 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" data-config-attr="content" data-config-val="metaDescription"
+        content="Vinay - Senior DevSecOps & Multi-Cloud Architect Portfolio. 10+ years of experience in Azure, AWS, GCP, Kubernetes, CI/CD, and Security.">
+    <title data-config-text="metaTitle">Vinay | Senior DevSecOps & Multi-Cloud Architect</title>
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&family=Fira+Code:wght@400;500&display=swap"
+        rel="stylesheet">
+
+    <!-- FontAwesome for standard icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body class="light-theme">
+
+    <!-- Glassmorphic Header -->
+    <header class="header">
+        <!-- Row 1: Logo + Page Switcher + Actions -->
+        <div class="header-top">
+            <div class="header-container">
+                <a href="index.html" class="logo" id="logo-link">
+                    <span class="logo-accent">&lt;</span><span data-config-text="nameUpper">VINAY</span><span class="logo-accent">.IO /&gt;</span>
+                </a>
+
+                <!-- Page Switcher -->
+                <div class="page-switcher">
+                    <a href="index.html" class="page-switch-btn" id="switch-portfolio">
+                        <i class="fa-solid fa-briefcase"></i>
+                        <span>Portfolio</span>
+                    </a>
+                    <a href="dso.html" class="page-switch-btn active" id="switch-dso">
+                        <i class="fa-solid fa-bolt"></i>
+                        <span>DevOps Second Opinion</span>
+                        <span class="pulse-dot"></span>
+                    </a>
+                    <a href="products-dashboard.html" class="page-switch-btn" id="switch-products">
+                        <i class="fa-solid fa-cubes"></i>
+                        <span>Products</span>
+                    </a>
+                </div>
+
+                <div class="header-actions">
+                    <button class="theme-toggle" id="theme-toggle-btn" aria-label="Toggle theme">
+                        <i class="fa-solid fa-moon"></i>
+                    </button>
+                    <button class="mobile-toggle" id="mobile-toggle-btn" aria-label="Toggle menu">
+                        <i class="fa-solid fa-bars"></i>
+                    </button>
+                </div>
+            </div>
+        </div>
+
+        <!-- Row 2: Sub Menu -->
+        <div class="header-sub">
+            <!-- DSO Nav (visible when DSO page active) -->
+            <nav class="nav-menu nav-dso" id="nav-dso">
+                <a href="#dso-top" class="nav-link active">Overview</a>
+                <a href="#dso-how" class="nav-link">How It Works</a>
+                <a href="#dso-expertise" class="nav-link">What I Fix</a>
+                <a href="#dso-compare" class="nav-link">Why Me</a>
+                <a href="#dso-examples" class="nav-link">Examples</a>
+                <a href="#dso-submit" class="nav-link">Submit Error</a>
+            </nav>
+        </div>
+    </header>
+
+    <div id="page-dso" class="page-content">
+
+        <!-- DevOps Second Opinion Offer Section -->
+        <section id="devops-second-opinion" class="dso-section">
+            <div class="dso-bg-effects">
+                <div class="dso-grid-lines"></div>
+                <div class="dso-glow dso-glow-1"></div>
+                <div class="dso-glow dso-glow-2"></div>
+            </div>
+            <div class="container dso-container">
+
+                <!-- Hero Banner -->
+                <div class="dso-hero" id="dso-top">
+                    <div class="dso-badge">
+                        <span class="dso-badge-dot"></span>
+                        <span>Direct Senior Architect Review</span>
+                    </div>
+                    <h1 class="dso-title">
+                        DevOps <span class="text-gradient">Second Opinion</span>
+                    </h1>
+                    <p class="dso-subtitle">
+                        Stuck on a Terraform apply failure or Kubernetes deployment crash? Don't spend hours guessing
+                        with generic, conflicting AI suggestions. Get a fast, accurate review and precise fix steps from
+                        a senior engineer within <strong data-config-text="dsoActiveHoursResponse">30 minutes</strong>.
+                    </p>
+                    <div class="dso-price-tag">
+                        <span class="dso-price-label">Review Rate:</span>
+                        <span class="dso-price" data-config-text="dsoRate">$5</span>
+                        <span class="dso-price-label" data-config-text="dsoRateLabel">for solution</span>
+                    </div>
+                    <a href="#dso-submit" class="btn btn-primary btn-lg dso-cta-btn">
+                        <i class="fa-solid fa-paper-plane"></i> Submit Your Incident Report
+                    </a>
+                </div>
+
+                <!-- How It Works -->
+                <div class="dso-how-it-works" id="dso-how">
+                    <h2 class="dso-section-title">How It Works</h2>
+                    <div class="dso-steps-grid">
+                        <div class="dso-step-card">
+                            <div class="dso-step-number">01</div>
+                            <div class="dso-step-icon"><i class="fa-solid fa-paste"></i></div>
+                            <h3>Paste Your Error</h3>
+                            <p>Share your Terraform, Kubernetes, or cloud error logs via the form below.</p>
+                        </div>
+                        <div class="dso-step-connector">
+                            <i class="fa-solid fa-arrow-right"></i>
+                        </div>
+                        <div class="dso-step-card">
+                            <div class="dso-step-number">02</div>
+                            <div class="dso-step-icon"><i class="fa-solid fa-magnifying-glass"></i></div>
+                            <h3>Expert Review</h3>
+                            <p>I analyze your error, validate AI-generated suggestions, and identify the real fix.</p>
+                        </div>
+                        <div class="dso-step-connector">
+                            <i class="fa-solid fa-arrow-right"></i>
+                        </div>
+                        <div class="dso-step-card">
+                            <div class="dso-step-number">03</div>
+                            <div class="dso-step-icon"><i class="fa-solid fa-check-double"></i></div>
+                            <h3>Get Exact Steps</h3>
+                            <p>Receive the precise fix with clear next steps — no guesswork, no fluff.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- What I Fix -->
+                <div class="dso-expertise" id="dso-expertise">
+                    <h2 class="dso-section-title">What I Can Fix For You</h2>
+                    <div class="dso-expertise-grid">
+                        <div class="dso-expertise-card">
+                            <div class="dso-expertise-icon">
+                                <svg viewBox="0 0 24 24" fill="currentColor" width="28" height="28">
+                                    <path
+                                        d="M1.42 6.42L8.14 2.5v7.84L1.42 14.26V6.42zm7.76 4.67l6.72-3.92v7.84l-6.72 3.92v-7.84zm7.76-4.67l6.64-3.92v7.84l-6.64 3.92V6.42zm-7.76 11.23l6.72-3.92v7.84l-6.72 3.92v-7.84z" />
+                                </svg>
+                            </div>
+                            <h4>Terraform Apply Failures</h4>
+                            <p>State lock issues, provider errors, resource conflicts, plan-vs-apply mismatches</p>
+                        </div>
+                        <div class="dso-expertise-card">
+                            <div class="dso-expertise-icon"><i class="fa-solid fa-dharmachakra"></i></div>
+                            <h4>Kubernetes Errors</h4>
+                            <p>CrashLoopBackOff, ImagePullBackOff, OOMKilled, pod scheduling failures</p>
+                        </div>
+                        <div class="dso-expertise-card">
+                            <div class="dso-expertise-icon"><i class="fa-solid fa-key"></i></div>
+                            <h4>IAM Permission Issues</h4>
+                            <p>Access denied errors, role misconfigurations, service account problems</p>
+                        </div>
+                        <div class="dso-expertise-card">
+                            <div class="dso-expertise-icon"><i class="fa-solid fa-arrows-spin"></i></div>
+                            <h4>CI/CD Pipeline Failures</h4>
+                            <p>Build errors, deployment stage failures, artifact publishing issues</p>
+                        </div>
+                        <div class="dso-expertise-card">
+                            <div class="dso-expertise-icon"><i class="fa-solid fa-lock"></i></div>
+                            <h4>SSL / Ingress / DNS</h4>
+                            <p>Certificate errors, ingress routing issues, DNS resolution failures</p>
+                        </div>
+                        <div class="dso-expertise-card">
+                            <div class="dso-expertise-icon"><i class="fa-solid fa-cloud-arrow-up"></i></div>
+                            <h4>Cloud Deployment Issues</h4>
+                            <p>Azure, AWS, GCP deployment errors, networking configs, resource provisioning</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Who Is This For -->
+                <div class="dso-audience">
+                    <h2 class="dso-section-title">Built For Engineers Who Need Answers <em>Now</em></h2>
+                    <div class="dso-audience-grid">
+                        <div class="dso-audience-card">
+                            <i class="fa-solid fa-user-graduate"></i>
+                            <span>Junior DevOps Engineers</span>
+                        </div>
+                        <div class="dso-audience-card">
+                            <i class="fa-solid fa-code"></i>
+                            <span>Developers Deploying First Time</span>
+                        </div>
+                        <div class="dso-audience-card">
+                            <i class="fa-solid fa-rocket"></i>
+                            <span>Startup Founders Doing Infra</span>
+                        </div>
+                        <div class="dso-audience-card">
+                            <i class="fa-solid fa-building"></i>
+                            <span>Engineers Blocked at Work</span>
+                        </div>
+                        <div class="dso-audience-card">
+                            <i class="fa-solid fa-clipboard-question"></i>
+                            <span>Interview Prep Candidates</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Why Not Just AI -->
+                <div class="dso-comparison" id="dso-compare">
+                    <h2 class="dso-section-title">Why Not Just Ask AI?</h2>
+                    <div class="dso-comparison-table">
+                        <div class="dso-comparison-col dso-col-ai">
+                            <div class="dso-col-header dso-col-header-ai">
+                                <i class="fa-solid fa-robot"></i>
+                                <h3>AI Alone</h3>
+                            </div>
+                            <ul>
+                                <li><i class="fa-solid fa-xmark"></i> 5 possible answers, no clarity</li>
+                                <li><i class="fa-solid fa-xmark"></i> Generic documentation links</li>
+                                <li><i class="fa-solid fa-xmark"></i> Conflicting fixes</li>
+                                <li><i class="fa-solid fa-xmark"></i> No context awareness</li>
+                                <li><i class="fa-solid fa-xmark"></i> You're still guessing</li>
+                            </ul>
+                        </div>
+                        <div class="dso-comparison-vs">VS</div>
+                        <div class="dso-comparison-col dso-col-expert">
+                            <div class="dso-col-header dso-col-header-expert">
+                                <i class="fa-solid fa-user-check"></i>
+                                <h3>Expert + AI</h3>
+                            </div>
+                            <ul>
+                                <li><i class="fa-solid fa-check"></i> One correct answer</li>
+                                <li><i class="fa-solid fa-check"></i> Validated against real experience</li>
+                                <li><i class="fa-solid fa-check"></i> Exact next steps</li>
+                                <li><i class="fa-solid fa-check"></i> Context-aware analysis</li>
+                                <li><i class="fa-solid fa-check"></i> 10+ years of production debugging</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Real Examples: AI vs Me -->
+                <div class="dso-examples-section" id="dso-examples">
+                    <h2 class="dso-section-title">See How I Help Where AI Fails</h2>
+                    <p class="dso-examples-desc">Here are real-world troubleshooting scenarios where AI gave generic or
+                        wrong suggestions, and how my manual review resolved them.</p>
+
+                    <!-- Examples Tab Switcher -->
+                    <div class="dso-example-tabs">
+                        <button class="example-tab-btn active" data-example="k8s">
+                            <i class="fa-solid fa-dharmachakra"></i> K8s CrashLoop
+                        </button>
+                        <button class="example-tab-btn" data-example="tf">
+                            <span class="svg-icon-tab-wrapper">
+                                <svg viewBox="0 0 24 24" fill="currentColor" class="tab-svg-icon"
+                                    style="width: 14px; height: 14px; display: inline-block; vertical-align: middle;">
+                                    <path
+                                        d="M1.42 6.42L8.14 2.5v7.84L1.42 14.26V6.42zm7.76 4.67l6.72-3.92v7.84l-6.72 3.92v-7.84zm7.76-4.67l6.64-3.92v7.84l-6.64 3.92V6.42zm-7.76 11.23l6.72-3.92v7.84l-6.72 3.92v-7.84z" />
+                                </svg>
+                            </span> TF State Lock
+                        </button>
+                        <button class="example-tab-btn" data-example="iam">
+                            <i class="fa-solid fa-key"></i> AWS IAM & KMS
+                        </button>
+                        <button class="example-tab-btn" data-example="ingress">
+                            <i class="fa-solid fa-network-wired"></i> Ingress 502
+                        </button>
+                        <a href="https://github.com/vinaycloudtech" data-config-href="githubUrl" target="_blank" rel="noopener noreferrer" class="example-tab-link">
+                            <i class="fa-brands fa-github"></i> More on GitHub
+                        </a>
+                    </div>
+
+                    <!-- Example Contents -->
+                    <div class="dso-example-contents">
+                        <!-- Example 1: K8s -->
+                        <div class="example-content-panel active" id="example-k8s">
+                            <div class="example-terminal">
+                                <div class="terminal-header">
+                                    <span class="circle red"></span>
+                                    <span class="circle yellow"></span>
+                                    <span class="circle green"></span>
+                                    <span class="terminal-title">kubectl logs auth-service-xyz12</span>
+                                </div>
+                                <div class="terminal-body-code">
+                                    <pre><code><span class="line-num">1</span><span class="log-info">[info]</span> Initializing Auth service configuration...
+<span class="line-num">2</span><span class="log-info">[info]</span> Connecting to database host: db-prod:5432
+<span class="line-num">3</span><span class="log-error">[error]</span> Fatal: database connection failed: connection refused to host "db-prod"
+<span class="line-num">4</span><span class="log-error">[error]</span>   at client.connect (/app/node_modules/pg/lib/client.js:12:15)
+<span class="line-num">5</span><span class="log-error">[error]</span>   at startApplication (/app/server.js:45:9)
+<span class="line-num">6</span><span class="log-info">[info]</span> Process exited with status code 1. Crashing.</code></pre>
+                                </div>
+                            </div>
+                            <div class="example-comparison-grid">
+                                <div class="comp-card card-ai">
+                                    <div class="card-title"><i class="fa-solid fa-robot"></i> What AI suggested</div>
+                                    <ul class="comp-list">
+                                        <li>"The database service is down. Verify PostgreSQL is running by ssh-ing to
+                                            db-prod host."</li>
+                                        <li>"Restart the database instance or check credentials in
+                                            application.properties."</li>
+                                        <li>"Check if security groups allow port 5432 ingress between backend and DB
+                                            subnet."</li>
+                                    </ul>
+                                    <div class="card-verdict"><strong>Why AI failed:</strong> Couldn't inspect the
+                                        active Kubernetes Service names and assumed a server-level networking down-time.
+                                    </div>
+                                </div>
+                                <div class="comp-card card-expert">
+                                    <div class="card-title"><i class="fa-solid fa-user-shield"></i> How I solved it
+                                    </div>
+                                    <p class="expert-solution">I inspected the helm templates. The PostgreSQL service in
+                                        Kubernetes was actually named <code>postgres-db-service</code>, but the
+                                        <code>auth-service</code> deployment ConfigMap environment variable
+                                        <code>DB_HOST</code> was referencing the legacy hostname <code>db-prod</code>. I
+                                        updated the ConfigMap definition to match the active Service DNS name.
+                                        <strong>Fixed in 2 minutes.</strong>
+                                    </p>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Example 2: TF State Lock -->
+                        <div class="example-content-panel" id="example-tf">
+                            <div class="example-terminal">
+                                <div class="terminal-header">
+                                    <span class="circle red"></span>
+                                    <span class="circle yellow"></span>
+                                    <span class="circle green"></span>
+                                    <span class="terminal-title">terraform apply</span>
+                                </div>
+                                <div class="terminal-body-code">
+                                    <pre><code><span class="line-num">1</span><span class="log-error">Error: Error acquiring the state lock: ResourceGroupNotFound</span>
+<span class="line-num">2</span> Lock Info:
+<span class="line-num">3</span>   ID:        e34a6e87-cb29-4d64-a745-f0ea910546cb
+<span class="line-num">4</span>   Path:      tfstate-storage-container/terraform.tfstate
+<span class="line-num">5</span>   Operation: Action: Create
+<span class="line-num">6</span>   Who:       github-runner-01@runner-pool
+<span class="line-num">7</span>   Created:   2026-05-29 12:30:15 UTC</code></pre>
+                                </div>
+                            </div>
+                            <div class="example-comparison-grid">
+                                <div class="comp-card card-ai">
+                                    <div class="card-title"><i class="fa-solid fa-robot"></i> What AI suggested</div>
+                                    <ul class="comp-list">
+                                        <li>"Run 'terraform force-unlock e34a6e87-cb29-4d64-a745-f0ea910546cb'
+                                            immediately."</li>
+                                        <li>"Delete the backend lease configuration from the tfstate file manually."
+                                        </li>
+                                        <li>"Upgrade your HashiCorp Terraform CLI version to resolve locking API
+                                            changes."</li>
+                                    </ul>
+                                    <div class="card-verdict"><strong>Why AI failed:</strong> Promoted high-risk
+                                        commands (force-unlock) without advising safety protocols or check-ups on
+                                        running processes.</div>
+                                </div>
+                                <div class="comp-card card-expert">
+                                    <div class="card-title"><i class="fa-solid fa-user-shield"></i> How I solved it
+                                    </div>
+                                    <p class="expert-solution">I advised against immediate force-unlocking to prevent
+                                        state corruption. Checked GitHub Actions and found that the runner container was
+                                        terminated midway due to a spot-instance eviction. Once verified no process was
+                                        running, I safely cleared the lock lease metadata key in Azure Blob Storage,
+                                        implemented lock-timeouts, and setup state recovery configs. <strong>Saved state
+                                            corruption in 4 minutes.</strong></p>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Example 3: AWS IAM & KMS -->
+                        <div class="example-content-panel" id="example-iam">
+                            <div class="example-terminal">
+                                <div class="terminal-header">
+                                    <span class="circle red"></span>
+                                    <span class="circle yellow"></span>
+                                    <span class="circle green"></span>
+                                    <span class="terminal-title">aws s3 cp test.txt s3://secure-data-bucket/</span>
+                                </div>
+                                <div class="terminal-body-code">
+                                    <pre><code><span class="line-num">1</span>upload failed: ./test.txt to s3://secure-data-bucket/test.txt
+<span class="line-num">2</span><span class="log-error">An error occurred (AccessDenied) when calling the PutObject operation.</span>
+<span class="line-num">3</span>[DEBUG] User: app-ec2-runner-role is not authorized
+<span class="line-num">4</span>        to perform: s3:PutObject on resource: "arn:aws:s3:::secure-data-bucket/test.txt"</code></pre>
+                                </div>
+                            </div>
+                            <div class="example-comparison-grid">
+                                <div class="comp-card card-ai">
+                                    <div class="card-title"><i class="fa-solid fa-robot"></i> What AI suggested</div>
+                                    <ul class="comp-list">
+                                        <li>"Attach 'AmazonS3FullAccess' managed policy to the app-ec2-runner-role."
+                                        </li>
+                                        <li>"Disable S3 Block Public Access configurations on secure-data-bucket."</li>
+                                        <li>"Add s3:PutObjectAcl permissions inside your IAM Role inline policies."</li>
+                                    </ul>
+                                    <div class="card-verdict"><strong>Why AI failed:</strong> Suggested widening S3
+                                        bucket access to 'public' (security violation) without diagnosing encryption
+                                        keys.</div>
+                                </div>
+                                <div class="comp-card card-expert">
+                                    <div class="card-title"><i class="fa-solid fa-user-shield"></i> How I solved it
+                                    </div>
+                                    <p class="expert-solution">The IAM policy already had proper S3 permissions. The
+                                        bucket, however, was configured with SSE-KMS custom keys. The custom KMS Key
+                                        policy did *not* designate the application's EC2 IAM Role as a 'Key User',
+                                        restricting the key use. I added <code>kms:GenerateDataKey</code> and
+                                        <code>kms:Decrypt</code> rights to the KMS policy for the specific IAM role.
+                                        <strong>Resolved securely in 5 minutes.</strong>
+                                    </p>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Example 4: Ingress 502 -->
+                        <div class="example-content-panel" id="example-ingress">
+                            <div class="example-terminal">
+                                <div class="terminal-header">
+                                    <span class="circle red"></span>
+                                    <span class="circle yellow"></span>
+                                    <span class="circle green"></span>
+                                    <span class="terminal-title">nginx-ingress-controller logs</span>
+                                </div>
+                                <div class="terminal-body-code">
+                                    <pre><code><span class="line-num">1</span><span class="log-error">[error] connect() failed (111: Connection refused) while connecting to upstream</span>
+<span class="line-num">2</span>  client: 10.244.0.1, server: app.example.com, request: "GET /api/users HTTP/1.1"
+<span class="line-num">3</span>  upstream: "http://10.244.1.45:8080/api/users"
+<span class="line-num">4</span>  host: "app.example.com"</code></pre>
+                                </div>
+                            </div>
+                            <div class="example-comparison-grid">
+                                <div class="comp-card card-ai">
+                                    <div class="card-title"><i class="fa-solid fa-robot"></i> What AI suggested</div>
+                                    <ul class="comp-list">
+                                        <li>"Restart the Ingress controller pods, they might have lost routing state."
+                                        </li>
+                                        <li>"Increase proxy_read_timeout and proxy_connect_timeout in Nginx ConfigMap."
+                                        </li>
+                                        <li>"Reinstall ingress-nginx chart; check if coreDNS is resolving backend pods."
+                                        </li>
+                                    </ul>
+                                    <div class="card-verdict"><strong>Why AI failed:</strong> Recommended heavy
+                                        infrastructure restarts rather than diagnosing service-level port setups.</div>
+                                </div>
+                                <div class="comp-card card-expert">
+                                    <div class="card-title"><i class="fa-solid fa-user-shield"></i> How I solved it
+                                    </div>
+                                    <p class="expert-solution">I verified the backend pods were healthy and listening on
+                                        port <code>8080</code>. However, the Kubernetes Service exposing them was mapped
+                                        to port <code>80</code> (targeting targetPort <code>8080</code>). The Ingress
+                                        YAML manifest was incorrectly routing directly to servicePort <code>8080</code>
+                                        instead of servicePort <code>80</code>. I corrected the Ingress backend
+                                        reference. <strong>Fixed in 3 minutes.</strong>
+                                        <a href="https://github.com/vinaycloudtech" data-config-href="githubUrl" target="_blank"
+                                            rel="noopener noreferrer" class="more-github-link"
+                                            style="display: inline-flex; align-items: center; gap: 4px; margin-left: 8px; color: var(--accent-cyan); text-decoration: underline; font-weight: 500;">
+                                            <i class="fa-brands fa-github"></i> More on GitHub
+                                        </a>
+                                    </p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Submission Form -->
+                <div class="dso-form-section" id="dso-submit">
+                    <h2 class="dso-section-title">Submit Incident Report</h2>
+                    <p class="dso-form-desc">Provide details of the incident or paste relevant console logs below. I
+                        will review and reply with a structured action plan within 30 minutes.</p>
+                    <div class="dso-form-container">
+                        <div id="dso-form-wrapper">
+                            <form class="dso-form" id="dso-form" action="mailto:Icloudtech@gmail.com" method="GET"
+                                enctype="text/plain">
+                                <div class="dso-form-row">
+                                    <div class="form-group">
+                                        <label for="dso-name">Your Name</label>
+                                        <input type="text" id="dso-name" name="name" required placeholder="John Doe">
+                                    </div>
+                                    <div class="form-group">
+                                        <label for="dso-email">Your Email</label>
+                                        <input type="email" id="dso-email" name="email" required
+                                            placeholder="john@example.com">
+                                    </div>
+                                </div>
+                                <div class="form-group">
+                                    <label for="dso-error-type">Error Category</label>
+                                    <select id="dso-error-type" name="error_type" required>
+                                        <option value="" disabled selected>Select the type of error...</option>
+                                        <option value="terraform">Terraform Apply / Plan Failure</option>
+                                        <option value="kubernetes">Kubernetes Deployment Error</option>
+                                        <option value="iam">IAM / Permission Issues</option>
+                                        <option value="cicd">CI/CD Pipeline Failure</option>
+                                        <option value="ssl-ingress-dns">SSL / Ingress / DNS Problem</option>
+                                        <option value="cloud-deployment">Cloud Deployment (Azure/AWS/GCP)</option>
+                                        <option value="other">Other DevOps Issue</option>
+                                    </select>
+                                </div>
+                                <div class="form-group">
+                                    <label for="dso-error-logs">Console Output / Error Logs</label>
+                                    <textarea id="dso-error-logs" name="error_logs" rows="8" required
+                                        placeholder="Paste your Terraform error, kubectl output, CI/CD logs, or cloud error message here..."></textarea>
+                                </div>
+                                <div class="form-group">
+                                    <label for="dso-context">Environment Details & Troubleshooting Context <span
+                                            class="dso-optional">(optional)</span></label>
+                                     <textarea id="dso-context" name="context" rows="3"
+                                        placeholder="Describe the cloud provider, tool versions, and any attempted fixes..."></textarea>
+                                </div>
+                                <div class="dso-form-footer">
+                                    <div class="dso-guarantee">
+                                        <i class="fa-solid fa-shield-check"></i>
+                                        <span><strong data-config-text="dsoRate">$5</strong> <span data-config-text="dsoRateLabel">per review</span> — Response within <span data-config-text="dsoActiveHoursResponse">30 minutes</span> during active
+                                            coverage hours</span>
+                                    </div>
+                                    <button type="submit" class="btn btn-primary btn-lg dso-submit-btn">
+                                        <i class="fa-solid fa-paper-plane"></i> Initialize Review — <span data-config-text="dsoRate">$5</span>
+                                    </button>
+                                </div>
+                            </form>
+                        </div>
+
+                        <div id="dso-success-wrapper" class="hidden">
+                            <div class="dso-success-header">
+                                <div class="success-icon-animated">
+                                    <i class="fa-solid fa-circle-check"></i>
+                                </div>
+                                <h3 class="success-title">Submission Initialized!</h3>
+                                <p class="success-desc">Please complete sending the email draft in your email client. I
+                                    will review it and reply with the exact fix steps within <strong>30
+                                        minutes</strong>.</p>
+
+                                <div class="success-actions">
+                                    <a href="#" id="dso-mailto-retry" class="btn btn-secondary btn-sm">
+                                        <i class="fa-solid fa-envelope-open-text"></i> Open Email Client Again
+                                    </a>
+                                    <a href="#dso-examples" class="btn btn-primary btn-sm">
+                                        <i class="fa-solid fa-magnifying-glass"></i> View Troubleshooting Examples
+                                    </a>
+                                    <button id="dso-submit-another" class="btn btn-outline btn-sm">
+                                        <i class="fa-solid fa-rotate-left"></i> Submit Another Error
+                                    </button>
+                                </div>
+                            </div>
+                        </div>
+
+                    </div>
+                </div>
+        </section>
+
+        <!-- DSO Footer -->
+        <footer class="footer dso-footer">
+            <div class="container footer-container">
+                <p>&copy; 2026 <span data-config-text="name">Vinay</span>. All rights reserved. Managed with GitOps.</p>
+                <div class="footer-socials">
+                    <a href="mailto:vinaycloudtech@gmail.com" data-config-href="email" data-config-prefix="mailto:" aria-label="Email"><i
+                            class="fa-solid fa-envelope"></i></a>
+                    <a href="tel:+919036133549" data-config-href="phoneIndiaRaw" data-config-prefix="tel:" aria-label="Phone"><i class="fa-solid fa-phone"></i></a>
+                    <a href="#" data-config-href="linkedinUrl" aria-label="LinkedIn"><i class="fa-brands fa-linkedin"></i></a>
+                    <a href="#" data-config-href="githubUrl" aria-label="GitHub"><i class="fa-brands fa-github"></i></a>
+                    <a href="#" data-config-href="youtubeUrl" aria-label="YouTube" target="_blank" rel="noopener noreferrer"><i class="fa-brands fa-youtube"></i></a>
+                    <a href="#" data-config-href="mediumUrl" aria-label="Medium" target="_blank" rel="noopener noreferrer"><i class="fa-brands fa-medium"></i></a>
+                    <a href="#" data-config-href="xUrl" aria-label="X" target="_blank" rel="noopener noreferrer"><i class="fa-brands fa-x-twitter"></i></a>
+                </div>
+            </div>
+        </footer>
+
+    </div><!-- /page-dso -->
+
+    <script src="config.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
