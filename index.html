@@ -1,0 +1,847 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" data-config-attr="content" data-config-val="metaDescription"
+        content="Vinay - Senior DevSecOps & Multi-Cloud Architect Portfolio. 10+ years of experience in Azure, AWS, GCP, Kubernetes, CI/CD, and Security.">
+    <title data-config-text="metaTitle">Vinay | Senior DevSecOps & Multi-Cloud Architect</title>
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&family=Fira+Code:wght@400;500&display=swap"
+        rel="stylesheet">
+
+    <!-- FontAwesome for standard icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body class="light-theme">
+
+    <!-- Glassmorphic Header -->
+    <header class="header">
+        <!-- Row 1: Logo + Page Switcher + Actions -->
+        <div class="header-top">
+            <div class="header-container">
+                <a href="index.html" class="logo" id="logo-link">
+                    <span class="logo-accent">&lt;</span><span data-config-text="nameUpper">VINAY</span><span
+                        class="logo-accent">.IO /&gt;</span>
+                </a>
+
+                <!-- Page Switcher -->
+                <div class="page-switcher">
+                    <a href="index.html" class="page-switch-btn active" id="switch-portfolio">
+                        <i class="fa-solid fa-briefcase"></i>
+                        <span>Portfolio</span>
+                    </a>
+                    <a href="dso.html" class="page-switch-btn" id="switch-dso">
+                        <i class="fa-solid fa-bolt"></i>
+                        <span>DevOps Second Opinion</span>
+                        <span class="pulse-dot"></span>
+                    </a>
+                    <a href="products-dashboard.html" class="page-switch-btn" id="switch-products">
+                        <i class="fa-solid fa-cubes"></i>
+                        <span>Products</span>
+                    </a>
+                </div>
+
+                <div class="header-actions">
+                    <a href="Vinay-Resume-Devops-Cloud-2025.docx" data-config-href="resumeFile"
+                        class="btn btn-sm btn-outline download-btn" download>
+                        <i class="fa-solid fa-file-arrow-down"></i> Resume
+                    </a>
+                    <button class="theme-toggle" id="theme-toggle-btn" aria-label="Toggle theme">
+                        <i class="fa-solid fa-moon"></i>
+                    </button>
+                    <button class="mobile-toggle" id="mobile-toggle-btn" aria-label="Toggle menu">
+                        <i class="fa-solid fa-bars"></i>
+                    </button>
+                </div>
+            </div>
+        </div>
+
+        <!-- Row 2: Sub Menu -->
+        <div class="header-sub">
+            <!-- Portfolio Nav (visible when portfolio page active) -->
+            <nav class="nav-menu nav-portfolio" id="nav-portfolio">
+                <a href="#about" class="nav-link active">About</a>
+                <a href="#projects" class="nav-link">Projects</a>
+                <a href="#skills" class="nav-link">Skills</a>
+                <a href="#experience" class="nav-link">Experience</a>
+                <a href="#certifications" class="nav-link">Certifications</a>
+                <a href="#contact" class="nav-link">Contact</a>
+            </nav>
+        </div>
+    </header>
+
+    <!-- ==================== PAGE: PORTFOLIO ==================== -->
+    <div id="page-portfolio" class="page-content">
+
+        <section id="about" class="hero-section">
+            <div class="stars-bg"></div>
+            <div class="container hero-container">
+                <div class="hero-content">
+                    <div class="badge-accent">
+                        <span class="pulse-dot"></span> Available for Cloud & DevSecOps Freelance Work
+                    </div>
+                    <h1 class="hero-title">
+                        Multi-Cloud <span class="text-gradient">Infrastructure</span>
+                        DevOps/Cloud Engineer
+                    </h1>
+                    <p class="hero-subtitle">
+                        Senior DevSecOps & Multi-Cloud Architect with <strong>10+ years of experience</strong>
+                        automating
+                        enterprise environments, securing software supply chains, and deploying high-availability
+                        Kubernetes
+                        workloads across Azure, GCP, and AWS.
+                    </p>
+                    <div class="hero-ctas">
+                        <a href="#projects" class="btn btn-primary">
+                            <i class="fa-solid fa-terminal"></i> Project
+                        </a>
+                        <a href="Vinay-Resume-Devops-Cloud-2025.docx" data-config-href="resumeFile"
+                            class="btn btn-secondary download-btn" download>
+                            <i class="fa-solid fa-download"></i> Download Resume
+                        </a>
+                    </div>
+
+                    <!-- Quick Stats -->
+                    <div class="hero-stats">
+                        <div class="stat-item">
+                            <span class="stat-num">10+</span>
+                            <span class="stat-label">Years Experience</span>
+                        </div>
+                        <div class="stat-item">
+                            <span class="stat-num">4+</span>
+                            <span class="stat-label">Major Certifications</span>
+                        </div>
+                        <div class="stat-item">
+                            <span class="stat-num">100%</span>
+                            <span class="stat-label">IaC Automation</span>
+                        </div>
+                    </div>
+
+                </div>
+
+                <div class="hero-visual">
+                    <div class="cloud-globe-container">
+                        <div class="globe-grid"></div>
+                        <div class="cloud-node node-azure" data-tooltip="Microsoft Azure">
+                            <i class="fa-brands fa-microsoft"></i>
+                        </div>
+                        <div class="cloud-node node-aws" data-tooltip="Amazon Web Services">
+                            <i class="fa-brands fa-aws"></i>
+                        </div>
+                        <div class="cloud-node node-gcp" data-tooltip="Google Cloud Platform">
+                            <i class="fa-brands fa-google"></i>
+                        </div>
+                        <div class="cloud-node node-k8s" data-tooltip="Kubernetes">
+                            <i class="fa-solid fa-dharmachakra"></i>
+                        </div>
+                        <div class="cloud-node node-terraform" data-tooltip="HashiCorp Terraform">
+                            <svg viewBox="0 0 24 24" fill="currentColor" class="svg-icon-node"
+                                style="width: 24px; height: 24px; vertical-align: middle;">
+                                <path
+                                    d="M1.42 6.42L8.14 2.5v7.84L1.42 14.26V6.42zm7.76 4.67l6.72-3.92v7.84l-6.72 3.92v-7.84zm7.76-4.67l6.64-3.92v7.84l-6.64 3.92V6.42zm-7.76 11.23l6.72-3.92v7.84l-6.72 3.92v-7.84z" />
+                            </svg>
+                        </div>
+                        <div class="cloud-node node-ansible" data-tooltip="Ansible Automation">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"
+                                stroke-linecap="round" stroke-linejoin="round" class="svg-icon-node"
+                                style="width: 22px; height: 22px; vertical-align: middle;">
+                                <circle cx="12" cy="12" r="10" />
+                                <path d="M12 6l-4 9h2l1-2h2l1 2h2z" fill="currentColor" />
+                            </svg>
+                        </div>
+                        <div class="cloud-node node-n8n" data-tooltip="n8n Workflow Automation">
+                            <svg viewBox="0 0 24 24" fill="currentColor" class="svg-icon-node"
+                                style="width: 24px; height: 24px; vertical-align: middle;">
+                                <circle cx="6" cy="6" r="3" />
+                                <circle cx="18" cy="6" r="3" />
+                                <circle cx="12" cy="18" r="3" />
+                                <path d="M6 6h12M12 18V6" stroke="currentColor" stroke-width="2.5" />
+                            </svg>
+                        </div>
+                        <div class="cloud-node node-shield" data-tooltip="DevSecOps Security">
+                            <i class="fa-solid fa-shield-halved"></i>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Highlighted Resource Links Grid -->
+                <div class="hero-resource-grid">
+                    <a href="https://github.com/vinaycloudtech" data-config-href="githubUrl" target="_blank"
+                        rel="noopener noreferrer" class="resource-card" title="GitHub Profile">
+                        <div class="resource-icon"><i class="fa-brands fa-github"></i></div>
+                        <span class="resource-label">GitHub</span>
+                    </a>
+                    <a href="https://linkedin.com/in/vinaycloudtech" data-config-href="linkedinUrl" target="_blank"
+                        rel="noopener noreferrer" class="resource-card" title="LinkedIn Profile">
+                        <div class="resource-icon"><i class="fa-brands fa-linkedin"></i></div>
+                        <span class="resource-label">LinkedIn</span>
+                    </a>
+                    <a href="https://notion.so/vinaycloudtech" data-config-href="notionUrl" target="_blank"
+                        rel="noopener noreferrer" class="resource-card" title="Notion Workspace">
+                        <div class="resource-icon"><i class="fa-solid fa-note-sticky"></i></div>
+                        <span class="resource-label">Notion</span>
+                    </a>
+                    <a href="https://vercel.com/vinaycloudtech" data-config-href="vercelUrl" target="_blank"
+                        rel="noopener noreferrer" class="resource-card" title="Vercel Deployments">
+                        <div class="resource-icon">
+                            <svg viewBox="0 0 24 24" class="svg-resource-icon">
+                                <path d="M12 2L2 22h20L12 2z" />
+                            </svg>
+                        </div>
+                        <span class="resource-label">Vercel</span>
+                    </a>
+                    <a href="https://netlify.com/vinaycloudtech" data-config-href="netlifyUrl" target="_blank"
+                        rel="noopener noreferrer" class="resource-card" title="Netlify Projects">
+                        <div class="resource-icon">
+                            <svg viewBox="0 0 24 24" class="svg-resource-icon">
+                                <path
+                                    d="M12 2a10 10 0 1 0 10 10A10 10 0 0 0 12 2zm1.6 15.6h-3.2l1.6-4.8zm1.2-5.4h-5.6l2.8-5.6z" />
+                            </svg>
+                        </div>
+                        <span class="resource-label">Netlify</span>
+                    </a>
+                    <a href="https://youtube.com/@vinaycloudtech" data-config-href="youtubeUrl" target="_blank"
+                        rel="noopener noreferrer" class="resource-card" title="YouTube Channel">
+                        <div class="resource-icon"><i class="fa-brands fa-youtube"></i></div>
+                        <span class="resource-label">YouTube</span>
+                    </a>
+                    <a href="https://medium.com/@vinaycloudtech" data-config-href="mediumUrl" target="_blank"
+                        rel="noopener noreferrer" class="resource-card" title="Medium Articles">
+                        <div class="resource-icon"><i class="fa-brands fa-medium"></i></div>
+                        <span class="resource-label">Medium</span>
+                    </a>
+                    <a href="https://twitter.com/vinaycloudtech" data-config-href="xUrl" target="_blank"
+                        rel="noopener noreferrer" class="resource-card" title="X (Twitter) Profile">
+                        <div class="resource-icon"><i class="fa-brands fa-x-twitter"></i></div>
+                        <span class="resource-label">X</span>
+                    </a>
+                </div>
+            </div>
+        </section>
+
+        <!-- Interactive DevOps Lab -->
+        <section id="projects" class="lab-section">
+            <div class="container">
+                <div class="section-header">
+                    <h2 class="section-title">DevSecOps Sample Project</h2>
+                    <p class="section-desc">Interact with the core systems of a modern cloud automation engineer. Run a
+                        live
+                        DevSecOps pipeline simulator or query my professional profile via the terminal CLI console.</p>
+                </div>
+
+                <div class="lab-tabs">
+                    <button class="lab-tab-btn active" data-tab="pipeline-tab">
+                        <i class="fa-solid fa-diagram-project"></i> DevSecOps CI/CD Process
+                    </button>
+                    <button class="lab-tab-btn" data-tab="terminal-tab">
+                        <i class="fa-solid fa-terminal"></i> Interactive Shell CLI
+                    </button>
+                </div>
+
+                <!-- Tab Contents -->
+                <div class="lab-content-wrapper">
+
+                    <!-- Tab 1: Pipeline Simulator -->
+                    <div class="lab-tab-content active" id="pipeline-tab">
+                        <div class="pipeline-simulator">
+                            <div class="pipeline-controls">
+                                <div class="control-header">
+                                    <span class="circle red"></span>
+                                    <span class="circle yellow"></span>
+                                    <span class="circle green"></span>
+                                    <span class="console-title">pipeline-trigger.yaml</span>
+                                </div>
+                                <div class="control-actions">
+                                    <button class="btn btn-sm btn-primary" id="run-pipeline-btn">
+                                        <i class="fa-solid fa-play"></i> Trigger Pipeline Build
+                                    </button>
+                                    <button class="btn btn-sm btn-outline" id="reset-pipeline-btn" disabled>
+                                        <i class="fa-solid fa-rotate-left"></i> Reset
+                                    </button>
+                                </div>
+                            </div>
+
+                            <!-- Pipeline Visual Nodes -->
+                            <div class="pipeline-flow">
+                                <div class="pipeline-step" id="step-commit">
+                                    <div class="step-icon"><i class="fa-solid fa-code-commit"></i></div>
+                                    <div class="step-name">1. Commit</div>
+                                    <div class="step-meta">Git Push</div>
+                                    <div class="step-status-indicator"></div>
+                                </div>
+                                <div class="pipeline-connector"></div>
+
+                                <div class="pipeline-step" id="step-build">
+                                    <div class="step-icon"><i class="fa-solid fa-gear"></i></div>
+                                    <div class="step-name">2. Build</div>
+                                    <div class="step-meta">Maven/Cake</div>
+                                    <div class="step-status-indicator"></div>
+                                </div>
+                                <div class="pipeline-connector"></div>
+
+                                <div class="pipeline-step" id="step-sast">
+                                    <div class="step-icon"><i class="fa-solid fa-magnifying-glass-chart"></i></div>
+                                    <div class="step-name">3. SAST</div>
+                                    <div class="step-meta">SonarQube</div>
+                                    <div class="step-status-indicator"></div>
+                                </div>
+                                <div class="pipeline-connector"></div>
+
+                                <div class="pipeline-step" id="step-security">
+                                    <div class="step-icon"><i class="fa-solid fa-shield-virus"></i></div>
+                                    <div class="step-name">4. Security</div>
+                                    <div class="step-meta">Snyk Scan</div>
+                                    <div class="step-status-indicator"></div>
+                                </div>
+                                <div class="pipeline-connector"></div>
+
+                                <div class="pipeline-step" id="step-deploy">
+                                    <div class="step-icon"><i class="fa-solid fa-cloud-arrow-up"></i></div>
+                                    <div class="step-name">5. Deploy</div>
+                                    <div class="step-meta">ArgoCD -> AKS</div>
+                                    <div class="step-status-indicator"></div>
+                                </div>
+                                <div class="pipeline-connector"></div>
+
+                                <div class="pipeline-step" id="step-monitor">
+                                    <div class="step-icon"><i class="fa-solid fa-chart-line"></i></div>
+                                    <div class="step-name">6. Monitor</div>
+                                    <div class="step-meta">Grafana Active</div>
+                                    <div class="step-status-indicator"></div>
+                                </div>
+                            </div>
+
+                            <!-- Pipeline Console Logs -->
+                            <div class="pipeline-console">
+                                <div class="console-output" id="pipeline-console-output">
+                                    <div class="log-line text-muted">// DevSecOps Automation Console initialized...
+                                    </div>
+                                    <div class="log-line text-muted">// Click "Trigger Pipeline Build" above to test the
+                                        CI/CD pipeline automation flow.</div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Tab 2: Terminal Console -->
+                    <div class="lab-tab-content" id="terminal-tab">
+                        <div class="terminal-container">
+                            <div class="terminal-header">
+                                <div class="terminal-buttons">
+                                    <span class="circle red"></span>
+                                    <span class="circle yellow"></span>
+                                    <span class="circle green"></span>
+                                </div>
+                                <span class="terminal-title"><span
+                                        data-config-text="nameLower">vinay</span>@devops-shell:~</span>
+                            </div>
+                            <div class="terminal-body" id="terminal-body">
+                                <div class="terminal-output">
+                                    <p class="terminal-text text-primary">System initialization complete...</p>
+                                    <p class="terminal-text">Welcome to <span data-config-text="name">Vinay</span>'s
+                                        Interactive Shell CLI. Type <span class="terminal-cmd-btn"
+                                            data-cmd="help">help</span> to list available commands.</p>
+                                    <br>
+                                </div>
+                                <div class="terminal-input-line">
+                                    <span class="terminal-prompt"><span
+                                            data-config-text="nameLower">vinay</span>@devops-shell:~$</span>
+                                    <input type="text" id="terminal-input" autofocus autocomplete="off"
+                                        spellcheck="false">
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+        </section>
+
+        <!-- Skills Section -->
+        <section id="skills" class="skills-section">
+            <div class="container">
+                <div class="section-header">
+                    <h2 class="section-title">Skills & Tech Stack</h2>
+                    <p class="section-desc">Highly proficient across cloud architectures, automated deployment patterns,
+                        security standardizations, and configuration management tools.</p>
+                </div>
+
+                <div class="skills-grid">
+
+                    <!-- Skill Card 1: Cloud -->
+                    <div class="skill-card">
+                        <div class="skill-card-icon"><i class="fa-solid fa-cloud"></i></div>
+                        <h3>Cloud Platforms</h3>
+                        <ul class="skill-list">
+                            <li><i class="fa-brands fa-microsoft skill-icon"></i> <span>Microsoft Azure
+                                    (IaaS/PaaS)</span>
+                            </li>
+                            <li><i class="fa-brands fa-google skill-icon"></i> <span>Google Cloud Platform (GCP)</span>
+                            </li>
+                            <li><i class="fa-brands fa-aws skill-icon"></i> <span>Amazon Web Services (AWS)</span></li>
+                            <li><i class="fa-solid fa-server skill-icon"></i> <span>Hybrid Cloud & Virtualization</span>
+                            </li>
+                        </ul>
+                    </div>
+
+                    <!-- Skill Card 2: Containerization -->
+                    <div class="skill-card">
+                        <div class="skill-card-icon"><i class="fa-solid fa-dharmachakra"></i></div>
+                        <h3>Containers & Orchestration</h3>
+                        <ul class="skill-list">
+                            <li><i class="fa-solid fa-dharmachakra skill-icon"></i> <span>Kubernetes (CKA / AKS /
+                                    GKE)</span></li>
+                            <li><i class="fa-brands fa-redhat skill-icon"></i> <span>Red-Hat OpenShift (OCP)</span></li>
+                            <li><i class="fa-brands fa-docker skill-icon"></i> <span>Docker & Container Security</span>
+                            </li>
+                            <li><i class="fa-solid fa-cubes skill-icon"></i> <span>Service Fabric & Microservices</span>
+                            </li>
+                        </ul>
+                    </div>
+
+                    <!-- Skill Card 3: CI/CD -->
+                    <div class="skill-card">
+                        <div class="skill-card-icon"><i class="fa-solid fa-arrows-spin"></i></div>
+                        <h3>CI/CD & Automation</h3>
+                        <ul class="skill-list">
+                            <li><i class="fa-solid fa-infinity skill-icon"></i> <span>Azure DevOps & VSTS
+                                    Pipelines</span>
+                            </li>
+                            <li><i class="fa-solid fa-gears skill-icon"></i> <span>Jenkins & Tekton Pipelines</span>
+                            </li>
+                            <li><i class="fa-brands fa-github skill-icon"></i> <span>GitLab CI & GitHub Workflows</span>
+                            </li>
+                            <li><i class="fa-solid fa-arrows-spin skill-icon"></i> <span>ArgoCD / GitOps
+                                    Deployments</span>
+                            </li>
+                            <li><i class="fa-solid fa-network-wired skill-icon"></i> <span>n8n Workflow &
+                                    Orchestration</span></li>
+                        </ul>
+                    </div>
+
+                    <!-- Skill Card 4: DevSecOps -->
+                    <div class="skill-card">
+                        <div class="skill-card-icon"><i class="fa-solid fa-shield-halved"></i></div>
+                        <h3>Security & SecOps</h3>
+                        <ul class="skill-list">
+                            <li><i class="fa-solid fa-shield-virus skill-icon"></i> <span>SAST/DAST (SonarQube,
+                                    Snyk)</span></li>
+                            <li><i class="fa-solid fa-user-shield skill-icon"></i> <span>Prisma / Veracode /
+                                    Checkmarx</span></li>
+                            <li><i class="fa-solid fa-shield-halved skill-icon"></i> <span>Sentinel / Compliance &
+                                    Security</span></li>
+                            <li><i class="fa-solid fa-key skill-icon"></i> <span>HashiCorp Vault Secrets</span></li>
+                        </ul>
+                    </div>
+
+                    <!-- Skill Card 5: IaC & Config -->
+                    <div class="skill-card">
+                        <div class="skill-card-icon"><i class="fa-solid fa-code"></i></div>
+                        <h3>Infrastructure as Code</h3>
+                        <ul class="skill-list">
+                            <li><i class="fa-solid fa-cubes-stacked skill-icon"></i> <span>Terraform (IaC
+                                    Automation)</span>
+                            </li>
+                            <li><i class="fa-solid fa-terminal skill-icon"></i> <span>ARM Templates & Ansible</span>
+                            </li>
+                            <li><i class="fa-brands fa-python skill-icon"></i> <span>Python & PowerShell
+                                    Automation</span>
+                            </li>
+                            <li><i class="fa-solid fa-rectangle-list skill-icon"></i> <span>Shell Scripting
+                                    (Bash)</span>
+                            </li>
+                        </ul>
+                    </div>
+
+                    <!-- Skill Card 6: Observability -->
+                    <div class="skill-card">
+                        <div class="skill-card-icon"><i class="fa-solid fa-eye"></i></div>
+                        <h3>Observability & SIEM</h3>
+                        <ul class="skill-list">
+                            <li><i class="fa-solid fa-chart-line skill-icon"></i> <span>Grafana & Datadog
+                                    Monitoring</span>
+                            </li>
+                            <li><i class="fa-solid fa-database skill-icon"></i> <span>ELK Stack & Splunk Logs</span>
+                            </li>
+                            <li><i class="fa-solid fa-desktop skill-icon"></i> <span>Azure Monitor & Log
+                                    Analytics</span>
+                            </li>
+                            <li><i class="fa-solid fa-shield-halved skill-icon"></i> <span>Disaster Recovery & Backup
+                                    Plan</span></li>
+                        </ul>
+                    </div>
+
+                    <!-- Skill Card 7: AIOps & ML Pipelines -->
+                    <div class="skill-card">
+                        <div class="skill-card-icon"><i class="fa-solid fa-brain"></i></div>
+                        <h3>AI Ops & ML Pipelines</h3>
+                        <ul class="skill-list">
+                            <li><i class="fa-solid fa-microchip skill-icon"></i> <span>AI Ops Platform
+                                    Engineering</span>
+                            </li>
+                            <li><i class="fa-solid fa-diagram-project skill-icon"></i> <span>ML Pipeline Automation
+                                    (Kubeflow/MLflow)</span></li>
+                            <li><i class="fa-solid fa-chart-line skill-icon"></i> <span>Model Performance &
+                                    Self-Monitoring</span></li>
+                            <li><i class="fa-solid fa-code-branch skill-icon"></i> <span>AI/ML Model CI/CD
+                                    Pipelines</span>
+                            </li>
+                        </ul>
+                    </div>
+
+                </div>
+            </div>
+        </section>
+
+        <!-- Work Experience Section -->
+        <section id="experience" class="experience-section">
+            <div class="container">
+                <div class="section-header">
+                    <h2 class="section-title">Work Experience</h2>
+                    <p class="section-desc">Over a decade driving infrastructure architecture, cloud migration projects,
+                        and
+                        automation strategies at major tech organizations.</p>
+                </div>
+
+                <div class="timeline">
+
+                    <!-- Experience Item 1 -->
+                    <div class="timeline-item">
+                        <div class="timeline-dot"></div>
+                        <div class="timeline-date">2024 - Present</div>
+                        <div class="timeline-content">
+                            <div class="timeline-header-meta">
+                                <span class="timeline-role">Platform Engineer | AI Ops</span>
+                                <span class="timeline-company">SpireZen Technology</span>
+                            </div>
+                            <div class="timeline-client"><strong>Client:</strong> Stanley Black & Decker (Retail Domain)
+                            </div>
+                            <ul class="timeline-bullets">
+                                <li>Created scalable CI/CD pipelines in Jenkins and Azure DevOps. Architected Tekton
+                                    pipeline structures utilizing Source-to-Image (S2I) containers.</li>
+                                <li>Implemented Nginx Controller routing mechanisms for enterprise microservices API
+                                    strategy.</li>
+                                <li>Provisioned staging and production environments using modularized Terraform
+                                    configuration, automating Azure virtual machines and scale sets.</li>
+                                <li>Architected disaster recovery frameworks for Azure Kubernetes Service (AKS) and
+                                    RedHat
+                                    OpenShift clusters.</li>
+                                <li>Engineered monitoring metrics dashboard integrations for Azure Log Analytics and
+                                    HashiCorp Vault.</li>
+                            </ul>
+                            <div class="timeline-tags">
+                                <span class="tag">Azure</span>
+                                <span class="tag">GCP</span>
+                                <span class="tag">Kubernetes</span>
+                                <span class="tag">Tekton</span>
+                                <span class="tag">Terraform</span>
+                                <span class="tag">Jenkins</span>
+                                <span class="tag">OpenShift</span>
+                                <span class="tag">Vault</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Experience Item 2 -->
+                    <div class="timeline-item">
+                        <div class="timeline-dot"></div>
+                        <div class="timeline-date">2020 - 2024</div>
+                        <div class="timeline-content">
+                            <div class="timeline-header-meta">
+                                <span class="timeline-role">DevOps Technical Lead Architect</span>
+                                <span class="timeline-company">HCL Technology</span>
+                            </div>
+                            <div class="timeline-client"><strong>Client:</strong> Glora (Healthcare Domain)</div>
+                            <ul class="timeline-bullets">
+                                <li>Orchestrated environment provisioning for new customers, maintaining strict SLA
+                                    standards.</li>
+                                <li>Managed and provisioned multi-cloud instances and environments across Azure and
+                                    Google
+                                    Cloud Platform.</li>
+                                <li>Automated production VM scale set architectures and Kubernetes (AKS) workloads using
+                                    Terraform scripting.</li>
+                                <li>Managed secure registry configurations with Docker Hub and Quay repositories,
+                                    ensuring
+                                    image vulnerability scanning.</li>
+                                <li>Created network routes, subnet peering, public/private subnets, and user-defined
+                                    network
+                                    pathways inside Google VPC and Azure VNet.</li>
+                            </ul>
+                            <div class="timeline-tags">
+                                <span class="tag">Azure</span>
+                                <span class="tag">GCP</span>
+                                <span class="tag">Kubernetes</span>
+                                <span class="tag">Docker</span>
+                                <span class="tag">VPC Networking</span>
+                                <span class="tag">Terraform</span>
+                                <span class="tag">GitLab CI</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Experience Item 3 -->
+                    <div class="timeline-item">
+                        <div class="timeline-dot"></div>
+                        <div class="timeline-date">2017 - 2019</div>
+                        <div class="timeline-content">
+                            <div class="timeline-header-meta">
+                                <span class="timeline-role">Cloud Senior Engineer</span>
+                                <span class="timeline-company">Amazon</span>
+                            </div>
+                            <div class="timeline-client"><strong>Client:</strong> Co-Op Bank (Banking Domain)</div>
+                            <ul class="timeline-bullets">
+                                <li>Designed and executed VSTS/Azure DevOps CI/CD models for multi-tiered application
+                                    builds
+                                    and automated deployments.</li>
+                                <li>Led cloud migrations transitioning legacy bare-metal servers and on-premise virtual
+                                    environments to Azure Virtual Machines.</li>
+                                <li>Developed infrastructure automation blueprints utilizing Azure Resource Manager
+                                    (ARM)
+                                    templates, enforcing strict standardization guidelines.</li>
+                                <li>Scaled storage layers and managed backup/recovery agents, configuring secure storage
+                                    container authorization and diagnosis metrics.</li>
+                            </ul>
+                            <div class="timeline-tags">
+                                <span class="tag">Azure</span>
+                                <span class="tag">ARM Templates</span>
+                                <span class="tag">VSTS / Azure DevOps</span>
+                                <span class="tag">VM Migrations</span>
+                                <span class="tag">Jenkins</span>
+                                <span class="tag">Windows Server</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Experience Item 4 -->
+                    <div class="timeline-item">
+                        <div class="timeline-dot"></div>
+                        <div class="timeline-date">2014 - 2017</div>
+                        <div class="timeline-content">
+                            <div class="timeline-header-meta">
+                                <span class="timeline-role">DevOps Engineer</span>
+                                <span class="timeline-company">Microsoft Corporation</span>
+                            </div>
+                            <div class="timeline-client"><strong>Client:</strong> Bosch (Retail Domain)</div>
+                            <ul class="timeline-bullets">
+                                <li>Maintained production reliability for Bosch's retail integration workflows,
+                                    providing
+                                    prompt infrastructure support and monitoring.</li>
+                                <li>Created custom VM profiles and virtual networks, configuring Azure NICs, routing
+                                    protocols, and custom network load balancing.</li>
+                                <li>Configured Tomcat and IIS web server deployments, managing continuous builds and
+                                    parallel job pipelines using Jenkins.</li>
+                            </ul>
+                            <div class="timeline-tags">
+                                <span class="tag">Azure</span>
+                                <span class="tag">VNet Networking</span>
+                                <span class="tag">Tomcat Server</span>
+                                <span class="tag">Jenkins CI</span>
+                                <span class="tag">Build Pipelines</span>
+                            </div>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+        </section>
+
+        <!-- Certifications Section -->
+        <section id="certifications" class="certifications-section">
+            <div class="container">
+                <div class="section-header">
+                    <h2 class="section-title">Certifications & Education</h2>
+                    <p class="section-desc">Verified credentials reflecting deep technical expertise and commit to
+                        maintaining standard operational best practices.</p>
+                </div>
+
+                <div class="certs-grid">
+
+                    <!-- Cert 1 -->
+                    <div class="cert-card">
+                        <div class="cert-badge">
+                            <i class="fa-brands fa-redhat redhat-icon"></i>
+                        </div>
+                        <div class="cert-details">
+                            <h3>Red-Hat Certified System Administrator</h3>
+                            <p class="cert-issuer">Red Hat (RHCSA)</p>
+                            <span class="cert-status">Active Credential</span>
+                        </div>
+                    </div>
+
+                    <!-- Cert 2 -->
+                    <div class="cert-card">
+                        <div class="cert-badge">
+                            <i class="fa-solid fa-dharmachakra k8s-icon"></i>
+                        </div>
+                        <div class="cert-details">
+                            <h3>Certified Kubernetes Administrator</h3>
+                            <p class="cert-issuer">Cloud Native Computing Foundation (CKA)</p>
+                            <span class="cert-status">Active Credential</span>
+                        </div>
+                    </div>
+
+                    <!-- Cert 3 -->
+                    <div class="cert-card">
+                        <div class="cert-badge">
+                            <i class="fa-brands fa-microsoft azure-icon"></i>
+                        </div>
+                        <div class="cert-details">
+                            <h3>Microsoft Azure Administrator</h3>
+                            <p class="cert-issuer">Microsoft (AZ-104)</p>
+                            <span class="cert-status">Active Credential</span>
+                        </div>
+                    </div>
+
+                    <!-- Cert 4 -->
+                    <div class="cert-card">
+                        <div class="cert-badge">
+                            <i class="fa-brands fa-aws aws-icon"></i>
+                        </div>
+                        <div class="cert-details">
+                            <h3>AWS Certified Solutions Architect</h3>
+                            <p class="cert-issuer">Amazon Web Services (Professional & Associate)</p>
+                            <span class="cert-status">Active Credentials</span>
+                        </div>
+                    </div>
+
+                </div>
+
+                <!-- Education Box -->
+                <div class="education-box">
+                    <div class="edu-header">
+                        <i class="fa-solid fa-graduation-cap"></i>
+                        <h3>Education History</h3>
+                    </div>
+                    <div class="edu-timeline">
+                        <div class="edu-item">
+                            <div class="edu-meta">
+                                <span class="edu-degree">Bachelor of Science in Computer Science & Engineering</span>
+                                <span class="edu-school">Jawaharlal Nehru Technological University, India</span>
+                            </div>
+                            <span class="edu-date">2010 - 2014</span>
+                        </div>
+                        <div class="edu-item">
+                            <div class="edu-meta">
+                                <span class="edu-degree">Intermediate in Pre-University Board</span>
+                                <span class="edu-school">Hyderabad, India</span>
+                            </div>
+                            <span class="edu-date">2008 - 2010</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact Section -->
+        <section id="contact" class="contact-section">
+            <div class="container">
+                <div class="section-header">
+                    <h2 class="section-title">Get In Touch</h2>
+                    <p class="section-desc">Have an upcoming cloud migration project, need Kubernetes consulting, or
+                        want to
+                        scale your DevSecOps practice? Drop a message!</p>
+                </div>
+
+                <div class="contact-wrapper">
+                    <div class="contact-info-cards">
+
+                        <div class="info-card">
+                            <div class="info-icon"><i class="fa-solid fa-envelope"></i></div>
+                            <div class="info-text">
+                                <h4>Email Me</h4>
+                                <a href="mailto:vinaycloudtech@gmail.com" data-config-href="email"
+                                    data-config-prefix="mailto:" data-config-text="email">vinaycloudtech@gmail.com</a>
+                            </div>
+                        </div>
+
+                        <div class="info-card">
+                            <div class="info-icon"><i class="fa-solid fa-phone"></i></div>
+                            <div class="info-text">
+                                <h4>Call Me / WhatsApp</h4>
+                                <p>India: <span data-config-text="phoneIndia">+91 90361 33549</span></p>
+                                <p>Global: <span data-config-text="phoneGlobal">+1 571 685 2220</span></p>
+                            </div>
+                        </div>
+
+                        <div class="info-card">
+                            <div class="info-icon"><i class="fa-solid fa-location-dot"></i></div>
+                            <div class="info-text">
+                                <h4>Availability</h4>
+                                <p>Open for global remote contract work & consulting</p>
+                            </div>
+                        </div>
+
+                    </div>
+
+                    <div class="contact-form-container">
+                        <form class="contact-form" id="contact-form" action="mailto:vinaycloudtech@gmail.com"
+                            data-config-attr="action" data-config-val="email" data-config-prefix="mailto:" method="GET"
+                            enctype="text/plain">
+                            <div class="form-row">
+                                <div class="form-group">
+                                    <label for="name">Your Name</label>
+                                    <input type="text" id="name" name="name" required placeholder="John Doe">
+                                </div>
+                                <div class="form-group">
+                                    <label for="email">Your Email</label>
+                                    <input type="email" id="email" name="email" required placeholder="john@example.com">
+                                </div>
+                            </div>
+                            <div class="form-group">
+                                <label for="subject">Subject</label>
+                                <input type="text" id="subject" name="subject" required
+                                    placeholder="Project Freelance Consulting">
+                            </div>
+                            <div class="form-group">
+                                <label for="message">Message</label>
+                                <textarea id="message" name="body" rows="5" required
+                                    placeholder="Describe your project, technologies required, and timelines..."></textarea>
+                            </div>
+
+                            <button type="submit" class="btn btn-primary btn-block">
+                                <i class="fa-solid fa-paper-plane"></i> Send Direct Email
+                            </button>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Footer -->
+        <footer class="footer">
+            <div class="container footer-container">
+                <p>&copy; 2026 <span data-config-text="name">Vinay</span>. All rights reserved. Managed with GitOps.</p>
+                <div class="footer-socials">
+                    <a href="mailto:vinaycloudtech@gmail.com" data-config-href="email" data-config-prefix="mailto:"
+                        aria-label="Email"><i class="fa-solid fa-envelope"></i></a>
+                    <a href="tel:+919036133549" data-config-href="phoneIndiaRaw" data-config-prefix="tel:"
+                        aria-label="Phone"><i class="fa-solid fa-phone"></i></a>
+                    <a href="#" data-config-href="linkedinUrl" aria-label="LinkedIn"><i
+                            class="fa-brands fa-linkedin"></i></a>
+                    <a href="#" data-config-href="githubUrl" aria-label="GitHub"><i class="fa-brands fa-github"></i></a>
+                    <a href="#" data-config-href="youtubeUrl" aria-label="YouTube" target="_blank"
+                        rel="noopener noreferrer"><i class="fa-brands fa-youtube"></i></a>
+                    <a href="#" data-config-href="mediumUrl" aria-label="Medium" target="_blank"
+                        rel="noopener noreferrer"><i class="fa-brands fa-medium"></i></a>
+                    <a href="#" data-config-href="xUrl" aria-label="X" target="_blank" rel="noopener noreferrer"><i
+                            class="fa-brands fa-x-twitter"></i></a>
+                </div>
+            </div>
+        </footer>
+
+    </div><!-- /page-portfolio -->
+
+    <script src="config.js"></script>
+    <script src="script.js"></script>
+</body>
+
+</html>
