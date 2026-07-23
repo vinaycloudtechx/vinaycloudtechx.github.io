@@ -20,18 +20,18 @@ const CONFIG = {
     githubUrl: "https://github.com/vinaycloudtech",
     linkedinUrl: "https://linkedin.com/in/vinaycloudtech",
     notionUrl: "https://notion.so/vinaycloudtech",
-    vercelUrl: "https://vinaycloudtechx.vercel.app",
-    netlifyUrl: "https://vinaycloudtech.netlify.app",
+    vercelUrl: "https://vinaycloudtechx.github.io/",
+    netlifyUrl: "https://vinaycloudtechx.github.io/",
     youtubeUrl: "https://youtube.com/@vinaycloudtech",
     mediumUrl: "https://medium.com/@vinaycloudtech",
     xUrl: "https://twitter.com/vinaycloudtech",
 
 
     // DevOps Second Opinion (DSO) Incident Rates and Parameters
-    dsoRate: "$5",
-    dsoRateLabel: "per review",
+    dsoRate: "Connect for more",
+    dsoRateLabel: "",
     dsoActiveHoursResponse: "30 minutes",
 
     // Document Assets
-    resumeFile: "Vinay-Resume-Devops-Cloud.docx"
+    resumeFile: "Vinay-Resume-Devops-Cloud-2027.docx"
 };
